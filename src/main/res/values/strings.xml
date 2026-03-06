@@ -1,0 +1,31 @@
+<resources>
+
+<string name="app_name">WalletApp</string>
+
+<string name="username">\@rubeniamaeeeee</string>
+
+<string name="wallet">Wallet</string>
+<string name="savings">Savings</string>
+<string name="credit">Credit</string>
+<string name="cards">Cards</string>
+<string name="loans">Loans</string>
+
+<string name="balance">₱ 20,000.00</string>
+<string name="wallet_balance">Wallet balance</string>
+
+<string name="cash_in">Cash In</string>
+<string name="send">Send</string>
+
+<string name="bank_transfer">Bank Transfer</string>
+<string name="raffle">Raffle Promo</string>
+<string name="crypto">Crypto</string>
+<string name="refer">Refer &amp; Earn</string>
+
+<string name="load">Load</string>
+<string name="bills">Bills</string>
+<string name="shopping">Shopping</string>
+<string name="more">More</string>
+
+<string name="show_qr">Show My QR</string>
+
+</resources>
